@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/ankith179">
-    <img src="https://readme-typing-svg.herokuapp.com?size=20&width=650&lines=Data+Engineer+%7C+Software+Developer+%7C+Generative+AI;M.Tech+CSE+Student+%7C+Python+%7C+Java+%7C+SQL;Apache+Spark+%7C+Hadoop+%7C+Machine+Learning;Always+Learning+and+Building+Real-World+Projects+🚀" />
+    <img src="https://readme-typing-svg.herokuapp.com?size=20&width=650&lines=M.Tech+CSE+Student+%7C+Python+%7C+Java+%7C+SQL;LLMs+%7C+RAG+%7C+Knowledge+Graphs+%7C+React;FastAPI+%7C+Docker+%7C+Machine+Learning;Always+Learning+and+Building+Real-World+Projects+🚀" />
   </a>
 </p>
 
@@ -10,19 +10,21 @@
 <img src="https://komarev.com/ghpvc/?username=ankith179&label=Profile%20Views&color=0e75b6&style=flat" alt="ankith179"/>
 </p>
 
-Welcome to my GitHub profile! I'm passionate about building scalable software, data engineering pipelines, and AI-powered applications.
+Welcome to my GitHub profile! I build software, work with data, and build AI-powered applications. I am a fast learner, and I pick up new tools and domains quickly.
 
 ---
 
 ## 💡 About Me
 
-- 🔭 Currently working on **Data Engineering, Full Stack Development & Generative AI Projects**
-- 🌱 Learning **Apache Spark, Hadoop, System Design, Advanced DSA, LLMs & Cloud Technologies**
-- 👯 Looking to collaborate on **Open Source, Data Engineering, AI/ML and Full Stack Projects**
-- 🤝 Seeking guidance in **Cloud, Distributed Systems, System Design & Software Engineering**
-- 💬 Ask me about **Python, Java, SQL, Data Engineering, REST APIs, Machine Learning & GenAI**
+- 🔭 Currently working on **data systems, full-stack applications and LLM-powered projects**
+- 🎓 My M.Tech thesis project is **Vigilant**, a change-aware traceability system that links code, requirements and tests using retrieval, LLMs and a knowledge graph
+- 🌱 Learning **System Design, Advanced DSA, LLMs, RAG, Knowledge Graphs & Cloud Technologies**
+- 👯 Looking to collaborate on **Open Source, data and AI/ML projects**
+- 🤝 Seeking guidance in **Cloud, Distributed Systems and System Design**
+- 💬 Ask me about **Python, Java, SQL, REST APIs, Machine Learning, LLMs and RAG**
 - 📫 Reach me at **ankith.singh17@gmail.com**
 - ⚡ Fun Fact: **I enjoy solving DSA problems, building AI applications and learning new technologies every day.**
+- 💼 I have interned at **Wipro** (REST APIs for a GenAI chatbot) and **CoreTek Labs** (data analysis and research)
 
 ---
 
@@ -70,17 +72,10 @@ Welcome to my GitHub profile! I'm passionate about building scalable software, d
 ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST-API-blue?style=for-the-badge)
 
-### Data Engineering
-
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Apache Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
-![Apache Hive](https://img.shields.io/badge/Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black)
-
 ### Databases
 
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/sql_server-CC2927.svg?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![MongoDB](https://img.shields.io/badge/mongodb-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ### AI • Machine Learning
 
@@ -109,8 +104,6 @@ Welcome to my GitHub profile! I'm passionate about building scalable software, d
 # 📊 GitHub Stats
 
 ![](https://github-readme-stats.vercel.app/api?username=ankith179&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=ankith179&theme=tokyonight&hide_border=true)
 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=ankith179&theme=tokyonight&hide_border=true&layout=compact)
 
